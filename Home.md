@@ -20,7 +20,7 @@ Geographic data
 
 Data analysis 
 -------------
-Statistical analysis [[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+Statistical analysis [[https://help.github.com/assets/images/help/wiki/wiki_add_image.png|alt=octocat]]
 Time series analysis
 Network analysis
 Text analysis
