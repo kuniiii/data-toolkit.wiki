@@ -17,3 +17,10 @@ Networked entities
 Time series
 Geographic data
 ...
+
+Data analysis 
+-------------
+Statistical analysis [[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+Time series analysis
+Network analysis
+Text analysis
