@@ -3,6 +3,7 @@ Welcome to the data-toolkit wiki!
 # Data process steps
 
 Getting data | Telling with data 
+------------ | ----------------- 
 Scraping | Visualization
 Collecting data | Materialization
 Cleaning data |
