@@ -4,7 +4,7 @@ Welcome to the data-toolkit wiki!
 
 Getting data | Telling with data 
 ------------ | ----------------- 
-Scraping [[https://help.github.com/assets/images/help/wiki/wiki_add_image.png|alt=octocat]] | Visualization
+Scraping ![[https://help.github.com/assets/images/help/wiki/wiki_add_image.png|alt=octocat]] | Visualization
 Collecting data | Materialization
 Cleaning data |
 
