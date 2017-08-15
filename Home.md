@@ -8,8 +8,9 @@ Scraping<br>[[https://help.github.com/assets/images/help/wiki/wiki_add_image.png
 Collecting data | Materialization
 Cleaning data |
 
+
 Types of data | 
----- |
+------------- |
 Numbers | 
 Qualitative values | 
 Textual | 
